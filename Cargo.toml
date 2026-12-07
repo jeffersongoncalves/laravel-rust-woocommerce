@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-woocommerce"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "WooCommerce REST API v3 client for Laravel for Rust: products, variations, categories, tags, orders, notes, refunds, customers, coupons, webhooks, taxes, payment gateways, shipping, reports and batch"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-woocommerce"
+keywords = ["laravel", "woocommerce", "ecommerce", "wordpress", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
