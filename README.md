@@ -2,6 +2,10 @@
 
 # Laravel Rust WooCommerce
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-woocommerce?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-woocommerce/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-woocommerce/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-woocommerce/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-woocommerce?style=flat-square)](LICENSE.md)
+
 [WooCommerce](https://woocommerce.com/) REST API v3 client for [Laravel for Rust](https://laravel.com/rust): products, variations, categories, tags, orders, order notes, refunds, customers, coupons, webhooks, taxes, payment gateways, shipping zones, reports, system status and batch writes.
 
 Rust port of [jeffersongoncalves/laravel-woocommerce](https://github.com/jeffersongoncalves/laravel-woocommerce). The PHP package's ~60 `listX/getX/createX/updateX/deleteX` methods become one `Resource` per collection; calls return the decoded JSON and failures are `Err` with WooCommerce's status, `code` and `message`.
