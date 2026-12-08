@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-woocommerce"
+name = "jeffersongoncalves-laravel-rust-woocommerce"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "WooCommerce REST API v3 client for Laravel for Rust: products, va
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-woocommerce"
 keywords = ["laravel", "woocommerce", "ecommerce", "wordpress", "api-client"]
+
+[lib]
+name = "laravel_rust_woocommerce"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

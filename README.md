@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-woocommerce](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-woocommerce = "0.1"
+jeffersongoncalves-laravel-rust-woocommerce = "0.1"
 ```
 
 ```rust
